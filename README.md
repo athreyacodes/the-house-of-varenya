@@ -35,7 +35,20 @@ If you change the tagline, description, or contact details, update both `src/app
 
 ## Hosting
 
-The site is hosted on Cloudflare Pages. Production deploys from the `main` branch. The custom domain is `https://thehouseofvarenya.com`.
+The site is hosted on Cloudflare Pages:
+
+- Preview/production URL: `https://the-house-of-varenya.pages.dev`
+- Custom domain (after nameservers move to Cloudflare): `https://thehouseofvarenya.com`
+
+This Pages project currently uses Direct Upload. To publish a new build:
+
+```bash
+npm ci
+npm run build
+npx wrangler pages deploy dist/the-house-of-varenya/browser --project-name the-house-of-varenya
+```
+
+Git-based automatic deploys need the Cloudflare Workers and Pages GitHub app connected to `athreyacodes/the-house-of-varenya`. Direct Upload projects cannot be converted to Git later; create a new Pages project if you want Git integration.
 
 ## Screenshots
 
