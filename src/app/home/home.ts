@@ -2,9 +2,12 @@ import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 
 import { brand } from '../brand';
 import { SeoService } from '../seo';
+import { ContactEmail } from './contact-email/contact-email';
+import { ContactInstagram } from './contact-instagram/contact-instagram';
 
 @Component({
   selector: 'app-home',
+  imports: [ContactEmail, ContactInstagram],
   templateUrl: './home.html',
   styleUrl: './home.scss',
   changeDetection: ChangeDetectionStrategy.OnPush

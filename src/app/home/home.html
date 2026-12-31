@@ -1,43 +1,19 @@
 <div class="page">
-  <header class="hero">
-    <h1>{{ brand.name }}</h1>
-    <p class="tagline">{{ brand.tagline }}</p>
-  </header>
+  <div class="content">
+    <header class="hero">
+      <h1>{{ brand.name }}</h1>
+      <p class="tagline">{{ brand.tagline }}</p>
+    </header>
 
-  <main>
-    <p class="intro">{{ brand.intro }}</p>
-    <p class="soon">{{ brand.comingSoon }}</p>
+    <main>
+      <p class="intro">{{ brand.intro }}</p>
 
-    <nav class="contact" aria-label="Contact">
-      <a
-        class="contact-link"
-        [href]="brand.instagramUrl"
-        rel="noopener noreferrer"
-        target="_blank"
-      >
-        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.6" />
-          <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6" />
-          <circle cx="17.2" cy="6.8" r="1" fill="currentColor" />
-        </svg>
-        <span>
-          <span class="contact-kicker">Instagram</span>
-          {{ brand.instagramHandle }}
-        </span>
-      </a>
-
-      <a class="contact-link" [href]="'mailto:' + brand.email">
-        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <rect x="3.5" y="5.5" width="17" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6" />
-          <path d="M4.2 7.2 12 12.4l7.8-5.2" fill="none" stroke="currentColor" stroke-width="1.6" />
-        </svg>
-        <span>
-          <span class="contact-kicker">Email</span>
-          {{ brand.email }}
-        </span>
-      </a>
-    </nav>
-  </main>
+      <nav class="contact" aria-label="Contact">
+        <app-contact-instagram />
+        <app-contact-email ngSkipHydration />
+      </nav>
+    </main>
+  </div>
 
   <footer>
     <p>© {{ year }} {{ brand.name }} · Bangalore, India</p>

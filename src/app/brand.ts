@@ -3,7 +3,6 @@ export const brand = {
   tagline: 'Handwoven silk sarees — launching soon',
   intro:
     'We are curating handwoven silk sarees sourced directly from weavers across India. The House of Varenya is an upcoming online brand, launching soon from Bangalore.',
-  comingSoon: 'Coming soon',
   website: 'https://thehouseofvarenya.com',
   email: 'thehouseofvarenya@gmail.com',
   instagramHandle: '@the_house_of_varenya',
